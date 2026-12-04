@@ -4,7 +4,7 @@
 ![スクリーンショット](./docs/screenshot.png)
 
 ##　URL
-https://itoharariku.github.io/portfolio/
+
 
 ## 概要
 就職活動で使用することを目的とした自己紹介用サイトとなります。
