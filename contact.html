@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PORTFOLIO</title>
+</head>
+
+<header>
+    <div>
+        <h1><a href="index.html">Riku Itohara</a></h1>
+        <p>Last updated 12/2026</p>
+    </div>
+
+    <button class="hamburger" id="js-hamburger" aria-label="メニューを開く">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+    <nav class="nav-menu" id="js-nav">
+        <ul>
+            <li><a href="top/top.html">TOP</a></li>
+            <li><a href="about/about.html">自己紹介</a></li>
+            <li><a href="contact/contact.html">お問い合わせ</a></li>
+        </ul>
+    </nav>
+</header>
+
+<body>
+    <h1 class="titleh1">こんにちは！</h1>
+    <p class="titlep">皆様からのご連絡をお待ちしております。</p>
+
+
+    <div class="form">
+        <form action="https://formspree.io/f/myegjrlb" method="POST">
+
+            <label>お問い合わせ区分 <span></span></label><br>
+                <input type="radio" name="区分" value="企業" id="company" checked><label for="company">企業（法人）</label>
+                <input type="radio" name="区分" value="個人" id="individual"><label for="individual">個人（学生・個人の方）</label><br>
+
+
+                <!-- 企業を選んだ場合 -->
+            <div id="company-fields">
+                <label for="company-name">会社名 <span></span></label><br>
+                    <input type="text" name="会社名" id="companyname" placeholder="株式会社〇〇〇〇"><br>
+
+                <label for="post">部署名/ご所属 <span class="optional">※任意</span></label><br>
+                    <input type="text" name="部署名" id="post" placeholder="人事部"><br>
+
+            </div>
+
+
+            <label for="name">お名前/ご担当者様名 <span>※必須</span></label><br>
+                <input type="text" name="名前" id="name" placeholder="山田 太郎" required><br>
+            
+
+            <label for="mail">Eメール <span>※必須</span></label><br>
+                <input type="email" name="メール" id="mail" pattern="[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$" placeholder="email@example.com" required><br>
+
+
+            <label>ご要件 <span></span></label><br>
+                <input type="radio" name="要件" value="インターンシップ" id="internship" checked><label for="internship">インターンシップのご案内</label>
+                <input type="radio" name="要件" value="その他" id="other"><label for="other">その他</label><br>
+
+
+            <!-- インターンを選んだ場合 -->
+            <div id="internship-fields">
+                <label>期間 <span></span></label><br>
+                    <input type="radio" name="インターン期間" value="長期" id="long-term" checked><label for="long-term">長期</label>
+                    <input type="radio" name="インターン期間" value="短期" id="short-term"><label for="short-term">短期</label>
+                    <input type="radio" name="インターン期間" value="web" id="web"><label for="web">web</label>
+                    <input type="radio" name="インターン期間" value="その他" id="other-date"><label for="other-date">その他</label><br>
+            
+
+                <label for="date">時期 <span></span></label><br>
+                    <select name="時期" id="date">
+                        <option value="2027/01">2027年1月</option>
+                        <option value="2027/02">2027年2月</option>
+                        <option value="2027/03">2027年3月</option>
+                        <option value="2027/04">2027年4月</option>
+                        <option value="2027/05">2027年5月</option>
+                        <option value="2027/06">2027年6月</option>
+                        <option value="2027/07">2027年7月</option>
+                        <option value="2027/08">2027年8月</option>
+                        <option value="2027/09">2027年9月</option>
+                        <option value="2027/10">2027年10月</option>
+                        <option value="2027/11">2027年11月</option>
+                        <option value="2027/12">2027年12月</option>
+                        <option value="2028/01">2028年1月</option>
+                        <option value="2028/02">2028年2月</option>
+                        <option value="2028/03">2028年3月</option>
+                    </select><br>
+            </div>
+
+
+            <!-- その他を選んだ場合 -->
+            <div id="other-fields">
+                <label for="other-text">その他 <span></span></label><br>
+                    <input type="text" name="その他内容" id="other-text" placeholder="その他を入力"><br>
+            </div>
+
+
+            <div>
+                <label for="main-text">お問い合わせ内容 <span>※必須</span></label><br>
+
+                <textarea name="お問い合わせ内容" id="main-text" placeholder="メッセージを入力" required></textarea><br>
+            </div>
+
+
+            <button type="submit">送信する</button>
+        </form>
+    </div>
+</body>
+
+<footer>
+    <h1>Thank you for coming!</h1>
+
+    <ul>
+        <li><a href="top/top.html">TOP</a></li>
+        <li><a href="about/about.html">自己紹介</a></li>
+        <li><a href="contact/contact.html">お問い合わせ</a></li>
+    </ul>
+
+    <p>© 2026 Riku Itohara</p>
+</footer>
+</html>
