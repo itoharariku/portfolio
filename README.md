@@ -7,7 +7,7 @@
 就職活動で使用することを目的とした自己紹介用サイトとなります。
 
 ## 技術スタック
-- **Frontend**: HTML・CSS
+- **Frontend**: HTML・CSS/JavaScript
 - **AI**：genspark（デザイン参考、制作ルール作成、ハンバーガーメニュー）
 
 ## 主な機能
