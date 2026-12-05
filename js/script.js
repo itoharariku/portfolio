@@ -11,7 +11,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // メニュー内のリンクをクリックしたときにもメニューを閉じる場合
     const navLinks = nav.querySelectorAll('a');
-    navLinks.forEach(link => {
+    navLinks.forEach((link) => {
       link.addEventListener('click', () => {
         hamburger.classList.remove('is-active');
         nav.classList.remove('is-active');
@@ -26,43 +26,61 @@ document.addEventListener('DOMContentLoaded', () => {
 // 区分
 const radioButtons = document.querySelectorAll('input[name="区分"]');
 const companyFields = document.getElementById('company-fields');
+const companyNameInput = document.getElementById('company-name') || document.getElementById('companyname');
 
-companyFields.style.display = 'block';
+if (companyFields) {
+  companyFields.style.display = 'block';
+}
 
-radioButtons.forEach(radio => {
-    radio.addEventListener('change', (e) => {
-        if (e.target.value === '企業') {
-            companyFields.style.display = 'block';
-        } else {
-            companyFields.style.display = 'none';
-        }
-    });
+radioButtons.forEach((radio) => {
+  radio.addEventListener('change', (e) => {
+    if (!companyFields) return;
+
+    if (e.target.value === '企業') {
+      companyFields.style.display = 'block';
+      if (companyNameInput) companyNameInput.required = true;
+    } else {
+      companyFields.style.display = 'none';
+      if (companyNameInput) {
+        companyNameInput.required = false;
+        companyNameInput.value = '';
+      }
+    }
+  });
 });
+
 
 // ---ご要件の切り替え ---
 const reqRadioButtons = document.querySelectorAll('input[name="要件"]');
 const internshipFields = document.getElementById('internship-fields');
-const reviewFields = document.getElementById('review-fields');
 const otherFields = document.getElementById('other-fields');
-const jikiSelect = document.getElementById('jiki');
-const sonotatext = document.getElementById('sonotatext');
+const dateSelect = document.getElementById('date');
+const otherTextInput = document.getElementById('other-text');
 
-reqRadioButtons.forEach(radio => {
-    radio.addEventListener('change', (e) => {
-        internshipFields.style.display = 'none';
-        reviewFields.style.display = 'none';
-        otherFields.style.display = 'none';
-        jikiSelect.removeAttribute('required');
-        sonotatext.removeAttribute('required');
+const updateReqFields = (value) => {
+  if (internshipFields) internshipFields.style.display = 'none';
+  if (otherFields) otherFields.style.display = 'none';
 
-        if (e.target.value === 'インターンシップ') {
-            internshipFields.style.display = 'block';
-            jikiSelect.setAttribute('required', 'required');
-        } else if (e.target.value === '感想') {
-            reviewFields.style.display = 'block';
-        } else if (e.target.value === 'その他') {
-            otherFields.style.display = 'block';
-            sonotatext.setAttribute('required', 'required');
-        }
-    });
+  if (dateSelect) dateSelect.removeAttribute('required');
+  if (otherTextInput) otherTextInput.removeAttribute('required');
+
+  if (value === 'インターンシップ') {
+    if (internshipFields) internshipFields.style.display = 'block';
+    if (dateSelect) dateSelect.setAttribute('required', 'required');
+  } else if (value === 'その他') {
+    if (otherFields) otherFields.style.display = 'block';
+    if (otherTextInput) otherTextInput.setAttribute('required', 'required');
+  }
+};
+
+// 初期選択状態に合わせて反映
+const checkedReq = document.querySelector('input[name="要件"]:checked');
+if (checkedReq) {
+  updateReqFields(checkedReq.value);
+}
+
+reqRadioButtons.forEach((radio) => {
+  radio.addEventListener('change', (e) => {
+    updateReqFields(e.target.value);
+  });
 });

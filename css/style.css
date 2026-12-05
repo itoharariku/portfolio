@@ -59,10 +59,10 @@ header h1{
 }
 
 header p{
-  font-size: .8rem;
+  font-size: .6rem;
   color: gray;
   margin-left: 16px;
-  align-content: center;
+  align-content: end;
 }
 
 a {
@@ -235,194 +235,181 @@ button:active {
 .section-title{
   display: flex;
   margin-left: 12px;
+  margin-top: 12px;
   color: gray;
 }
 
-.fhoto-content{
+.photo-content{
+  background-color: #a3bc80;
+  color: #fff;
   margin: 12px;
-  display: flex;
-  flex-direction: column;
   gap: 12px;
+  padding: 24px;
 }
 
-.fhoto-content img{
+.photo-content p{
+  font-size: 1.2rem;
+  padding: 12px;
+}
+
+.photo-content img{
   width: 100%;
-  height: 100%;
+  height: 400px;
 }
 
 
 /* about */
-.pr{
-    display: flex;
-    padding-bottom: 96px;
-    border-bottom: 1px solid gray;
+.about-main-title{
+  margin-top: 36px;
+  margin-left:12px;
 }
 
-.pr img{
-    width: 100%;
-    padding: 12px;
+.public-relations{
+  display: flex;
+  flex-direction: column-reverse;
+  padding-bottom: 12px;
+  border-bottom: 1px solid gray;
 }
 
-.pr div{
-    display: flex;
-    gap: 24px;
-    margin: 24px;
+.public-relations img{
+  padding: 50px;
 }
 
-.zayuunomei{
-    margin-top: 12px;
-    margin-bottom: 12px;
-    padding: 12px;
+.motto{
+  margin-top: 12px;
+  padding: 12px;
 }
 
-.before{
-    display: flex;
-    margin-top: 96px;
-    padding-bottom: 96px;
-    border-bottom: 1px solid gray;
+.motto-sub-text{
+  padding:8px 8px 24px 8px;
+  border-bottom: 1px solid gray;
 }
 
-.mokuji{
-    font-size: 3rem;
-    margin-left: 96px;
-}
-
-.border{
-    border-bottom: 1px solid gray;
-    padding-bottom: 34px;
-}
-
-.bennkyo{
+.study{
     padding: 24px;
     border-bottom: 1px solid gray;
 }
 
-.seikatu{
-padding: 24px;
-    border-bottom: 1px solid gray;
-}
-
-.root{
-    display: flex;
-    padding: 6px;
-}
-
-.root p{
-    font-size: .8rem;
-    width: 50%;
-    text-align: center;
-    margin-left: 200px;
-    margin-bottom: 32px;
-    align-content: center;
-}
-
-.root h1{
-    font-size:1.1rem ;
-    width: 100%;
-    text-align: center;
-    align-content: center;
-    margin-left: 48px;
-    margin-bottom: 32px;
-}
-
-.power{
-    border-top: 1px solid gray;
-    display: flex;
-    justify-content: space-around;
-    font-size: 3rem;
-    margin-top: 96px;
-}
-
-.kenntei{
-    font-size: 2rem;
-    margin: 12px;
-}
-
-.sikaku{
-    display: flex;
-    flex-direction: row-reverse;
-    justify-content: start;
-    padding: 8px;
-    border-bottom: 1px solid gray;
-    margin: 8px;
-    font-size: 1.5rem;
-}
-
-.sikakuname{
-  margin-right: 48px;
-}
-
-.shusai{
-  font-size: 1.3rem;
-}
-
-.sukiru{
-    display: flex;
-    justify-content: space-between;
-}
-
-.sikaku br{
+.lifestyle{
   display: none;
 }
 
-.hiniti{
-  margin-right: 18px;
+.career{
+    margin-top: 48px;
 }
 
-.shusai{
-  font-size: .7rem;
+.career-title{
+    font-size: 1.8rem;
+    margin-left: 24px;
 }
 
-.sennryoku{
-            font-size: 2rem;
-    margin: 12px;
+.root{
+  margin: 24px 12px 12px 12px;
+  border-bottom: 1px solid #000000;
 }
 
-.sukiru{
-        display: flex;
-    justify-content: space-between;
-    padding: 8px;
+.root p{
+  font-size: 1rem;
+  width: 50%;
+  margin: 12px 0 12px 24px;
 }
 
-.qa{
-   margin-top: 96px;
-    border-top: 1px solid gray;
+.root h1{
+  font-size:1rem ;
+  width: 100%;
+  margin-left: 12px;
+  margin-bottom: 32px;
+}
+
+.test{
+  font-size: 1.8rem;
+  margin-top: 48px;
+  margin-left: 24px;
+}
+
+.test-content{
+  display: flex;
+  flex-direction: column-reverse;
+  padding: 8px;
+  margin: 0 8px 8px 8px;
+  font-size: 1.4rem;
+}
+
+.test-name{
+  margin-right: 24px;
+  font-size: 1.3rem;
+}
+
+.host{
+  font-size: 1.1rem;
+  margin-bottom: 4px;
+}
+
+.test-date{
+  font-size: 1rem;
+  width: 50%;
+  margin: 12px 0 12px 24px;
+}
+
+.skill-title{
+  font-size: 1.8rem;
+  padding-top: 36px;
+  padding-left: 24px;
+  margin-top: 36px;
+  margin-bottom: 36px;
+  border-top: 1px solid #000000;
+}
+
+.skill{
+  padding: 8px;
+  display: flex;
+  justify-content: space-around;
+}
+
+.skill h1{
+  width: 100%;
+  font-size: 1.2rem;
+  text-align: center;
+  align-content: center;
+}
+
+.skill p{
+  width: 100%;
+  font-size: 2rem;
 }
 
 .question{
-         font-size: 2rem;
-    margin: 12px;
+  margin: 48px 0 0 12px;
 }
 
-.situmonn{
-    text-align: center;
-    display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
-    text-align: center;
+.question-title{
+  font-size: 1.8rem;
+  margin: 12px;
 }
 
-.situmonn div{
+.question-content div{
     margin: 32px;
+    line-height: 1.2;
 }
 
-.situmonn h1{
-    font-size: 2.5rem;
+.question-content h1{
+    font-size: 1.7rem;
+    margin-bottom: 12px;
 }
 
-.situmonn p{
-    font-size: 1.8rem;
+.question-content p{
+    font-size: 1.5rem;
 }
 
 
 /* contact */
-.titleh1{
+.contact-title{
   font-size: 2.5rem;
-  margin-left: 48px;
-  margin-top: 84px;
+  margin: 84px 0 12px 24px;
 }
 
-.titlep{
-  font-size: 1.5rem;
+.contact-text{
+  font-size: 1.2rem;
   margin-left: 12px;
 }
 
@@ -634,7 +621,7 @@ span{
   color: #d9534f;
   font-size: 0.8em;
 }
-.ninni{
+.optional{
   color: black;
 }
 
